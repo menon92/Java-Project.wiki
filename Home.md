@@ -1,5 +1,2 @@
-`printf("Hello World")`
+### This  Wiki is for Java Chatting Application
 
-### My Ubuntu 14.04.5 LTS Desktop
-
-https://github.com/menon92/Java-Project/blob/master/Java_Chat.png
